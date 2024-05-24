@@ -12,6 +12,7 @@ mutable：该关键字为一个修饰符。在默认的情况下，lambda函数�
 {statement}：函数体。在该函数体中，除了可以使用参数列表中的变量外，还可以使用所有捕获到的变量（即[capture] 中的变量）
 
 ![image](https://github.com/937m/Change/assets/91318072/0eaa4b00-fe35-4545-87b0-3f921ad82182)
+
 （1）[var] 表示值传递方式捕捉变量var。
 （2）[=] 表示值传递方式捕捉所有父作用域的变量（包括this指针）。
 （3）[&var] 表示引用传递捕捉变量var。
@@ -33,8 +34,10 @@ int main()
 
 //打印结果：sum[14]
 
+
 ![image](https://github.com/937m/Change/assets/91318072/886912c3-82fe-4de7-9ad4-63e81c6ff1ad)
 ![image](https://github.com/937m/Change/assets/91318072/724408dc-739a-4212-a4a4-1cb0c7d49c38)
+
 
 链接：
 https://zhuanlan.zhihu.com/p/384314474
